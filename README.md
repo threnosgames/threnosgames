@@ -6,13 +6,13 @@ I build with AI coding agents and local language models, then check the results 
 
 ### Start here
 
-**[seikilos-gpu-bench](https://github.com/threnosgames/seikilos-gpu-bench)** · Python
+**[seikilos-gpu-bench](https://github.com/threnosgames/seikilos-gpu-bench)** · Python<br>
 Checks whether a GPU speed-up claim holds up. It recomputes the numbers, rejects impossible results and looks for a control group. 66 tests, no dependencies.
 
-**[RTX 3090](https://github.com/threnosgames/phainou-rtx3090-unlock)** and **[RTX 3060](https://github.com/threnosgames/hoson-rtx3060-unlock)** lab notes
+**[RTX 3090](https://github.com/threnosgames/phainou-rtx3090-unlock)** and **[RTX 3060](https://github.com/threnosgames/hoson-rtx3060-unlock)** lab notes<br>
 Tensor unlock and undervolt results with raw logs. On the RTX 3090, the undervolt cut FurMark power by 30 W and temperature by about 5 °C, for about 2.5% fewer frames.
 
-**[medz-legacy-toolkit](https://github.com/threnosgames/medz-legacy-toolkit)** · Python, Windows
+**[medz-legacy-toolkit](https://github.com/threnosgames/medz-legacy-toolkit)** · Python, Windows<br>
 Prepares a music library for old iPods, with loudness analysis and headphone correction. It never writes to the device itself.
 
 ### A correction I am glad I made
